@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="fg" x1="92" y1="22" x2="30" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5B51B" />
+      <stop offset="55%" stop-color="#EF7435" />
+      <stop offset="100%" stop-color="#E7584A" />
+    </linearGradient>
+    <clipPath id="gc">
+      <path d="M 38 89 C 52 108, 86 112, 102 80 L 78 80 C 70 94, 52 98, 38 89 Z" />
+    </clipPath>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#FFFFFF" />
+  <g fill="url(#fg)">
+    <polygon points="75,30 79,32 85,12" />
+    <polygon points="59,28 63,28 61,4" />
+    <polygon points="40,36 44,33 30,19" />
+    <polygon points="29,51 31,47 13,40" />
+    <polygon points="26,64 26,68 4,66" />
+    <polygon points="33,81 36,84 19,98" />
+  </g>
+  <path
+    fill="url(#fg)"
+    d="M 96 44 A 38 38 0 1 0 51 96 C 36 88, 29 73, 32 57 C 36 39, 53 28, 70 31 C 79 32, 86 37, 91 44 Z"
+  />
+  <g clip-path="url(#gc)">
+    <rect x="34" y="76" width="72" height="36" fill="#07154D" />
+    <path d="M 36 93 C 56 105, 81 100, 100 85" fill="none" stroke="#FFFFFF" stroke-width="1.8" />
+    <path d="M 55 83 L 43 110" stroke="#FFFFFF" stroke-width="1.8" />
+    <path d="M 71 79 L 58 111" stroke="#FFFFFF" stroke-width="1.8" />
+    <path d="M 87 78 L 74 111" stroke="#FFFFFF" stroke-width="1.8" />
+  </g>
+</svg>
